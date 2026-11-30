@@ -9,7 +9,7 @@ export default {
     },
     disclaimer: {
         message:
-            'HumConnect est un agent conversationnel basé sur l’IA. Bien qu’il puisse récupérer des données auprès de sources externes fiables, cette technologie peut encore commettre des erreurs.',
+            'HumConnect est un prototype de LLM en cours de développement. Les conversations ne sont pas privées. Ne saisissez pas d’informations personnelles, sensibles ou confidentielles et ne vous fiez pas à ses réponses. Bien qu’HumConnect utilise des données provenant de sources fiables, des erreurs peuvent être commises.',
         dismiss: 'Fermer l’avertissement',
     },
     navigation: {
